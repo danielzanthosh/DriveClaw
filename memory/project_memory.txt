@@ -1,0 +1,19 @@
+=== CURRENT SUMMARY ===
+updated_at: 2026-04-14T00:00:00+00:00
+app_name: DriveClaw
+default_provider: stub
+default_models: stub-main | stub-fast | stub-fallback
+enabled_google_integrations: drive
+recent_project: none
+recent_repo_url: none
+recent_deployment_url: none
+recent_failure: none
+
+=== RECENT DECISIONS ===
+2026-04-14T00:00:00+00:00 | bootstrap | repository scaffold initialized
+
+=== PROJECT RECORDS ===
+2026-04-14T00:00:00+00:00 | system | no projects recorded yet
+
+=== ACTION LOG ===
+2026-04-14T00:00:00+00:00 | scaffold | initial memory file created
